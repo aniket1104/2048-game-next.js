@@ -1,0 +1,33 @@
+{
+  "name": "2048-game",
+  "version": "1.0.0",
+  "description": "A modern 2048 game built with Next.js, TypeScript, and PostgreSQL",
+  "author": "",
+  "license": "MIT",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@prisma/client": "^6.17.1",
+    "@types/node": "20.5.1",
+    "@types/react": "18.2.20",
+    "@types/react-dom": "18.2.7",
+    "eslint": "8.47.0",
+    "eslint-config-next": "14.0.4",
+    "lodash": "4.17.21",
+    "next": "14.2.7",
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "react-responsive": "9.0.2",
+    "typescript": "5.1.6",
+    "uid": "2.0.2"
+  },
+  "devDependencies": {
+    "@types/lodash": "4.14.202",
+    "@typescript-eslint/typescript-estree": "6.15.0",
+    "prisma": "^6.17.1"
+  }
+}
